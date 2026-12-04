@@ -1,5 +1,5 @@
 {
-    "name": "clockworkgeek/module-unsticky-navigation",
+    "name": "clockworkgeek/magento-unsticky-navigation",
     "description": "Stops Magento layered navigation from becoming a bot tarpit",
     "type": "magento2-module",
     "license": [
