@@ -1,0 +1,28 @@
+<?php
+/**
+ * Decode base64 back to real URLs
+ *
+ * Only decode when mousing over and beginning a touch.
+ * This is because sometimes filters are hidden in a collapsed section.
+ * Sometimes the filters are not even HTML initially.
+ * 'AJAX navigation' extensions do a lot of weird stuff.
+ * Events bubble up to the sidebar element and are then caught.
+ *
+ * @author Daniel Deady <daniel@clockworkgeek.com>
+ */
+?><script type="text/javascript">
+(document => {
+    const pattern = /^base64:([A-Za-z0-9+/]*=*)$/;
+    function onfocus(event) {
+        const target = event.target;
+        if (target.matches('a[href^="base64:"]')) {
+            target.href = target.href.replace(pattern, (_, encoded) => atob(encoded));
+        }
+    }
+
+    document.querySelectorAll('.sidebar-main').forEach(block => {
+        block.addEventListener('pointerover', onfocus);
+        block.addEventListener('focusin', onfocus);
+    });
+})(document);
+</script>

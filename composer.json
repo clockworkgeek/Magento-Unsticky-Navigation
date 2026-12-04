@@ -1,0 +1,25 @@
+{
+    "name": "clockworkgeek/module-unsticky-navigation",
+    "description": "Stops Magento layered navigation from becoming a bot tarpit",
+    "type": "magento2-module",
+    "license": [
+        "proprietary"
+    ],
+    "authors":[
+        {
+            "name":"Daniel Deady",
+            "email":"daniel@clockworkgeek.com"
+        }
+    ],
+    "require": {
+		"php": ">=7.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Clockworkgeek\\Unsticky\\": ""
+        }
+    }
+}

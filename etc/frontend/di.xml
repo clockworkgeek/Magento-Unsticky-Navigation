@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- Filtering on conventional attributes -->
+    <type name="Magento\Catalog\Model\Layer\Filter\Item">
+        <plugin name="clockworkgeek_unsticky_encoder" type="Clockworkgeek\Unsticky\Plugin\FilterItem" sortOrder="999"/>
+    </type>
+    
+    <!-- Filtering with swatch images -->
+    <type name="Magento\Swatches\Block\LayeredNavigation\RenderLayered">
+        <plugin name="clockworkgeek_unsticky_encoder" type="Clockworkgeek\Unsticky\Plugin\SwatchItem" sortOrder="999"/>
+    </type>
+</config>
